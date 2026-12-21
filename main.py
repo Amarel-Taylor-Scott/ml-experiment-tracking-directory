@@ -1,4 +1,4 @@
-"""ML Experiment Tracking & MLOps Directory — CLI.
+"""ML Experiment Tracking & MLOps Directory - CLI.
 
 Search, filter, and export a curated registry of MLOps tools, and regenerate the
 README from it.

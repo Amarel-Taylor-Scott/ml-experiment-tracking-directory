@@ -1,12 +1,12 @@
-"""ML Experiment Tracking & MLOps Directory — curated registry.
+"""ML Experiment Tracking & MLOps Directory - curated registry.
 
 A catalog of MLOps tooling: experiment trackers, model registries / serving,
 pipeline & workflow orchestrators, and data/model versioning. Entries are public
-projects/products catalogued with links — no third-party code is vendored here.
+projects/products catalogued with links - no third-party code is vendored here.
 
 Each entry records: name, vendor, category, whether it is open-source and/or
 self-hostable, license, a short note, and a link. Specs reflect public info at
-time of writing — verify against the source. Curation is best-effort and
+time of writing - verify against the source. Curation is best-effort and
 community-correctable via PRs; if a license is uncertain, the entry is omitted.
 """
 
@@ -47,7 +47,7 @@ class Tool:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public MLOps tools (links only; no code vendored).
+# Registry - curated, public MLOps tools (links only; no code vendored).
 # ---------------------------------------------------------------------------
 TOOLS: list[Tool] = [
     # --- Experiment tracking ---
@@ -88,6 +88,14 @@ TOOLS: list[Tool] = [
          open_source=True, self_host=True, repo="https://github.com/determined-ai/determined",
          note="Open-source deep-learning training platform with tracking + HPO.",
          tags=("training-platform", "hpo")),
+    Tool("replay-diff-kit", "Amarel Taylor Scott", Category.tracking, "MIT",
+         open_source=True, self_host=True, repo="https://github.com/Amarel-Taylor-Scott/replay-diff-kit",
+         note="Pure-stdlib deterministic run replay debugger, FNV-1a state-hash divergence bisector, and JSON snapshot delta viewer.",
+         tags=("replay", "bisect", "deterministic", "snapshots")),
+    Tool("agent-trace-scorer", "Amarel Taylor Scott", Category.tracking, "MIT",
+         open_source=True, self_host=True, repo="https://github.com/Amarel-Taylor-Scott/agent-trace-scorer",
+         note="Zero-dependency JSONL experiment and agent trace evaluator measuring step success rate, duplicate-loop waste, and latency.",
+         tags=("traces", "jsonl", "evaluation", "stdlib")),
 
     # --- Model registry & serving ---
     Tool("BentoML", "BentoML", Category.registry_serving, "Apache-2.0",
@@ -150,4 +158,8 @@ TOOLS: list[Tool] = [
          open_source=True, self_host=True, repo="https://github.com/pachyderm/pachyderm",
          note="Data-driven pipelines with data versioning/lineage.",
          tags=("lineage", "pipelines")),
+    Tool("org-brain-generator", "Amarel Taylor Scott", Category.data_version, "MIT",
+         open_source=True, self_host=True, repo="https://github.com/Amarel-Taylor-Scott/org-brain-generator/",
+         note="Pure-stdlib SCD2 snapshot delta, RFC 8785 JCS bi-temporal vault versioning, and 0-100 analog Org Brain MCP server.",
+         tags=("scd2", "bitemporal", "jcs", "mcp")),
 ]

@@ -1,0 +1,32 @@
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:Amarel-Taylor-Scott/agent-trace-scorer", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:Amarel-Taylor-Scott/replay-diff-kit", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:aimhubio/aim", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:apache/airflow", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:bentoml/bentoml", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:clearml/clearml", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:dagster-io/dagster", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:determined-ai/determined", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:flyteorg/flyte", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:guildai/guildai", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:idsia/sacred", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:iterative/dvc", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:kserve/kserve", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:kubeflow/kubeflow", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:mlflow/mlflow", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:netflix/metaflow", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:pachyderm/pachyderm", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:polyaxon/polyaxon", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:prefecthq/prefect", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:seldonio/mlserver", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:tensorflow/tensorboard", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:treeverse/lakefs", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "to": "github:zenml-io/zenml", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory/README.md#choosing-one-rules-of-thumb", "to": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory/data.py", "to": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory/main.py", "to": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory/report.py", "to": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory/tests", "to": "github:Amarel-Taylor-Scott/ml-experiment-tracking-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
